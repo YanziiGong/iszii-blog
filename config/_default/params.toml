@@ -1,0 +1,16 @@
+colorScheme = "blowfish"
+defaultAppearance = "light"
+autoSwitchAppearance = false
+
+enableSearch = true
+enableCodeCopy = true
+
+[homepage]
+layout = "profile"
+homepageImage = "/images/avatar.jpeg"
+showRecent = true
+
+[author]
+name = "iszii 🥟"
+headline = "Welcome to iszii's little space"
+bio = "Cybersecurity · AI · Code · Life"
