@@ -1,5 +1,4 @@
-baseURL = 'http://localhost/'
-languageCode = 'zh-cn'
+baseURL = 'https://yanziigong.github.io/iszii-blog/'
 title = 'iszii'
 theme = 'blowfish'
 defaultContentLanguage = 'zh-cn'
